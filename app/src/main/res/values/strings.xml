@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Babelfish</string>
+    <string name="logo_description">Babelfish pixel fish</string>
+    <string name="source_language">Input</string>
+    <string name="target_language">Output</string>
+    <string name="swap_languages">Swap languages</string>
+    <string name="start_listening">Start listening</string>
+    <string name="stop_listening">Stop listening</string>
+    <string name="source_caption">Heard</string>
+    <string name="target_caption">Translation</string>
+    <string name="waiting_for_speech">Waiting for speech&#8230;</string>
+    <string name="tap_to_begin">Ready for an offline session</string>
+    <string name="swap_symbol">⇄</string>
+    <string name="empty_translation">—</string>
+</resources>
